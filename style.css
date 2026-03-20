@@ -1,0 +1,79 @@
+index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti, [Nombre de tu novia]</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <header>
+            <h1>Te amo, [Nombre de tu novia]</h1>
+            <p>Eres la mejor cosa que me ha pasado.</p>
+        </header>
+
+        <main>
+            <section class="foto-principal">
+                <img src="https://via.placeholder.com/600x400.png" alt="Una foto de nosotros">
+            </section>
+
+            <section class="mensaje">
+                <h2>Un poco sobre ti...</h2>
+                <p>
+                    Me encanta tu sonrisa, la forma en que [pon algo que te encante de ella]. 
+                    Cada día a tu lado es una aventura y no cambiaría esto por nada del mundo.
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Con todo mi cariño, [arkaitz]</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+
+body {
+    background-color: #fce4ec; /* Un color de fondo suave y romántico */
+    font-family: 'Georgia', serif; /* Una fuente elegante */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* El contenedor principal de todo el contenido */
+.contenedor {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Una sombra sutil */
+    max-width: 700px;
+    text-align: center;
+}
+
+/* Estilos para los títulos */
+h1, h2 {
+    color: #d81b60; /* Un color rosa fuerte para los títulos */
+}
+
+/* Estilos para la foto principal */
+.foto-principal img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Estilos para el pie de página */
+footer {
+    margin-top: 30px;
+    font-style: italic;
+    color: #777;
+}
